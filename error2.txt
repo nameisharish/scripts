@@ -1,0 +1,5 @@
+/home/scripts
+Monday 04 August 2025 02:01:58 AM IST
+stderr.sh: line 6: Date: command not found
+root
+Linux localhost.localdomain 5.14.0-570.26.1.el9_6.x86_64 #1 SMP PREEMPT_DYNAMIC Sat Jul 5 16:29:35 EDT 2025 x86_64 x86_64 x86_64 GNU/Linux
